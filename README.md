@@ -302,6 +302,13 @@
 **20261108**
 - 张志航:Robust Inter-Series Dependency Modeling for Time Series Forecasting via Information-Theoretic Alignment [[paper](./assets/papers/2026/张志航Robust%20Inter-Series%20Dependency%20Modeling%20for%20Time%20Series%20Forecasting%20viaInformation-Theoretic%20Alignment.pdf)][[slide](./assets/slides/2026/张志航Robust%20Inter-Series%20Dependency%20Modeling%20.pdf)]
 
+**20261122**
+- 李德志:Spatio-Temporal Data Enhanced Vision-Language Model for Traffic Scene Understanding [[paper](./assets/papers/2026/李德志_Spatio-Temporal%20Data%20Enhanced%20Vision-Language%20Model%20for%20Traffic%20Scene%20Understanding.pdf)][[slide](./assets/slides/2026/李德志_Spatio-Temporal%20Data%20Enhanced%20Vision-Language%20Model%20for%20Traffic%20Scene%20Understanding组会文件.pdf)]
+- 徐振兴:Forecast-MAE: Self-supervised Pre-training for Motion Forecasting with Masked Autoencoders [[paper](./assets/papers/2026/徐振兴Forecast-MAE%20Self-supervised%20Pre-training%20for%20Motion%20Forecasting%20with%20Masked%20Autoencoders.pdf)][[slide](./assets/slides/2026/徐振兴Forecast-MAE%20Self-supervised%20Pre-training%20for%20Motion%20Forecasting%20with%20Masked%20Autoencoders.pdf组会汇报.pdf)]
+
+**20261206**
+-段梦奥:Unifying Road Representations Across Cities and Tasks [[paper](./assets/papers/2026/段梦奥UniRoad%20Unifying%20Road%20Representations%20Across%20Cities%20and%20Tasks.pdf)][[slide](./assets/slides/2026/段梦奥UniRoad%20Unifying%20Road%20Representations%20Across%20Cities%20and%20Tasks.pdf.pdf)]
+
 **其他顶会论文记录**
 
 - 庞媛媛：Dynamic Hypergraph Structure Learning for Traffic Flow Forecasting [[paper](./assets/papers/2024/庞媛媛Dynamic%20Hypergraph%20Structure%20Learning%20for%20Traffic%20Flow%20Forecasting.pdf)][[slide](./assets/slides/2024/庞媛媛Dynamic%20Hypergraph%20Structure%20Learning%20for%20Traffic%20Flow%20Forecasting.pdf)]

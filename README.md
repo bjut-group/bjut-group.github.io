@@ -307,7 +307,7 @@
 - 徐振兴:Forecast-MAE: Self-supervised Pre-training for Motion Forecasting with Masked Autoencoders [[paper](./assets/papers/2026/徐振兴Forecast-MAE%20Self-supervised%20Pre-training%20for%20Motion%20Forecasting%20with%20Masked%20Autoencoders.pdf)][[slide](./assets/slides/2026/徐振兴Forecast-MAE%20Self-supervised%20Pre-training%20for%20Motion%20Forecasting%20with%20Masked%20Autoencoders.pdf组会汇报.pdf)]
 
 **20261206**
--段梦奥:Unifying Road Representations Across Cities and Tasks [[paper](./assets/papers/2026/段梦奥UniRoad%20Unifying%20Road%20Representations%20Across%20Cities%20and%20Tasks.pdf)][[slide](./assets/slides/2026/段梦奥UniRoad%20Unifying%20Road%20Representations%20Across%20Cities%20and%20Tasks.pdf.pdf)]
+- 段梦奥:Unifying Road Representations Across Cities and Tasks [[paper](./assets/papers/2026/段梦奥UniRoad%20Unifying%20Road%20Representations%20Across%20Cities%20and%20Tasks.pdf)][[slide](./assets/slides/2026/段梦奥UniRoad%20Unifying%20Road%20Representations%20Across%20Cities%20and%20Tasks.pdf.pdf)]
 
 **其他顶会论文记录**
 
